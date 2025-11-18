@@ -56,5 +56,4 @@ Before you begin, make sure you have the following tools installed:
 
 ## Contact
 
-- [Telegram](https://t.me/plzbugmenot)
-- [Email](mailto:pleasebugmenot.dev@gmail.com)
+- [Telegram](https://t.me/wsol12)
